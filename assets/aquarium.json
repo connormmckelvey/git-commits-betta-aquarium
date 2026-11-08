@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-04T17:59:18.779108+00:00",
+  "updated_at": "2026-11-08T03:28:54.449504+00:00",
   "tank": {
     "width": 640,
     "height": 360,
@@ -13,16 +13,55 @@
   },
   "fish": [
     {
+      "name": "portfolio",
+      "full_name": "connormmckelvey/portfolio",
+      "repo_url": "https://github.com/connormmckelvey/portfolio",
+      "level": 3,
+      "stage": "Mature Adult",
+      "commits": 132,
+      "stars": 0,
+      "is_recent": true,
+      "last_active": "22h ago",
+      "appearance": "Canary Gold body, Flame Red fins (JavaScript 40% \u00b7 HTML 34% \u00b7 Active Bubble Puff)",
+      "colors": {
+        "primary": {
+          "role": "body_scales",
+          "language": "JavaScript",
+          "percentage": 40,
+          "color_name": "Canary Gold",
+          "hex": "#F1E05A"
+        },
+        "secondary": {
+          "role": "fins_and_veil",
+          "language": "HTML",
+          "percentage": 34,
+          "color_name": "Flame Red",
+          "hex": "#E34C26"
+        },
+        "accent": {
+          "role": "streamers_and_iridescence",
+          "language": "CSS",
+          "percentage": 26,
+          "color_name": "Royal Violet",
+          "hex": "#563D7C"
+        }
+      },
+      "phenotype": {
+        "fin_style": "Veiltail Cascade",
+        "archetype": "Compact Chubby"
+      }
+    },
+    {
       "name": "git-commits-betta-aquarium",
       "full_name": "connormmckelvey/git-commits-betta-aquarium",
       "repo_url": "https://github.com/connormmckelvey/git-commits-betta-aquarium",
       "level": 2,
       "stage": "Juvenile",
-      "commits": 20,
+      "commits": 21,
       "stars": 0,
-      "is_recent": true,
-      "last_active": "Today",
-      "appearance": "Slate Grey body, Ocean Blue fins (C 87% \u00b7 Python 12% \u00b7 Active Bubble Puff)",
+      "is_recent": false,
+      "last_active": "3d ago",
+      "appearance": "Slate Grey body, Ocean Blue fins (C 87% \u00b7 Python 12%)",
       "colors": {
         "primary": {
           "role": "body_scales",
@@ -52,45 +91,6 @@
       }
     },
     {
-      "name": "portfolio",
-      "full_name": "connormmckelvey/portfolio",
-      "repo_url": "https://github.com/connormmckelvey/portfolio",
-      "level": 3,
-      "stage": "Mature Adult",
-      "commits": 101,
-      "stars": 0,
-      "is_recent": false,
-      "last_active": "6d ago",
-      "appearance": "Flame Red body, Canary Gold fins (HTML 42% \u00b7 JavaScript 34%)",
-      "colors": {
-        "primary": {
-          "role": "body_scales",
-          "language": "HTML",
-          "percentage": 42,
-          "color_name": "Flame Red",
-          "hex": "#E34C26"
-        },
-        "secondary": {
-          "role": "fins_and_veil",
-          "language": "JavaScript",
-          "percentage": 34,
-          "color_name": "Canary Gold",
-          "hex": "#F1E05A"
-        },
-        "accent": {
-          "role": "streamers_and_iridescence",
-          "language": "CSS",
-          "percentage": 24,
-          "color_name": "Royal Violet",
-          "hex": "#563D7C"
-        }
-      },
-      "phenotype": {
-        "fin_style": "Veiltail Cascade",
-        "archetype": "Compact Chubby"
-      }
-    },
-    {
       "name": "Haplink",
       "full_name": "connormmckelvey/Haplink",
       "repo_url": "https://github.com/connormmckelvey/Haplink",
@@ -99,7 +99,7 @@
       "commits": 40,
       "stars": 5,
       "is_recent": false,
-      "last_active": "30d ago",
+      "last_active": "33d ago",
       "appearance": "Ocean Blue body, Magenta Pink fins (Python 79% \u00b7 C++ 18% \u00b7 5 Star Sparkles)",
       "colors": {
         "primary": {
@@ -138,7 +138,7 @@
       "commits": 5,
       "stars": 0,
       "is_recent": false,
-      "last_active": "99d ago",
+      "last_active": "102d ago",
       "appearance": "Ocean Blue body, Slate Grey fins (Python 39% \u00b7 C 36% \u00b7 Small Fry)",
       "colors": {
         "primary": {
@@ -177,7 +177,7 @@
       "commits": 21,
       "stars": 0,
       "is_recent": false,
-      "last_active": "114d ago",
+      "last_active": "117d ago",
       "appearance": "Ocean Blue body, Lime Green fins (Python 96% \u00b7 Shell 3%)",
       "colors": {
         "primary": {
@@ -216,7 +216,7 @@
       "commits": 29,
       "stars": 0,
       "is_recent": false,
-      "last_active": "186d ago",
+      "last_active": "190d ago",
       "appearance": "Flame Red body, Ocean Blue fins (HTML 51% \u00b7 Python 32%)",
       "colors": {
         "primary": {
