@@ -10,12 +10,12 @@
 
 | Repository | Fish Colors & Appearance | Level & Stage | Finnage Style | Activity |
 | :--- | :--- | :--- | :--- | :--- |
-| [**git-commits-betta-aquarium**](https://github.com/connormmckelvey/git-commits-betta-aquarium) | **Slate Grey body, Ocean Blue fins**<br><sub>C 87% · Python 12%</sub> | <kbd>Level 2</kbd> Juvenile<br><code>24 commits</code> | Crowntail Spikes<br><sub>Compact Chubby</sub> | Idle (7d ago) |
-| [**portfolio**](https://github.com/connormmckelvey/portfolio) | **Canary Gold body, Flame Red fins**<br><sub>JavaScript 40% · HTML 34%</sub> | <kbd>Level 3</kbd> Mature Adult<br><code>132 commits</code> | Veiltail Cascade<br><sub>Compact Chubby</sub> | Idle (22d ago) |
-| [**Haplink**](https://github.com/connormmckelvey/Haplink) | **Ocean Blue body, Magenta Pink fins**<br><sub>Python 79% · C++ 18% · 5 Star Sparkles</sub> | <kbd>Level 2</kbd> Juvenile<br><code>40 commits</code> | Plakat Fighter Blade<br><sub>Agile Predator</sub> | Idle (54d ago) · 5 stars |
-| [**surgical-cleaning-robot**](https://github.com/connormmckelvey/surgical-cleaning-robot) | **Ocean Blue body, Slate Grey fins**<br><sub>Python 39% · C 36% · Small Fry</sub> | <kbd>Level 1</kbd> Baby Fry<br><code>5 commits</code> | Doubletail Twin-Lobe<br><sub>Sleek Torpedo</sub> | Idle (123d ago) |
-| [**surgical-arm-ros2**](https://github.com/connormmckelvey/surgical-arm-ros2) | **Ocean Blue body, Lime Green fins**<br><sub>Python 96% · Shell 3%</sub> | <kbd>Level 2</kbd> Juvenile<br><code>21 commits</code> | Doubletail Twin-Lobe<br><sub>Royal Crest</sub> | Idle (138d ago) |
-| [**TACTUS-Medical-Robotics-FRI-Project**](https://github.com/connormmckelvey/TACTUS-Medical-Robotics-FRI-Project) | **Flame Red body, Ocean Blue fins**<br><sub>HTML 51% · Python 32%</sub> | <kbd>Level 2</kbd> Juvenile<br><code>29 commits</code> | Rosetail Petal-Fringe<br><sub>Sleek Torpedo</sub> | Idle (211d ago) |
+| [**projects-hiro-sesame**](https://github.com/connormmckelvey/projects-hiro-sesame) | **Magenta Pink body, Slate Grey fins**<br><sub>C++ 57% · C 43% · Small Fry, Active Bubble Puff</sub> | <kbd>Level 1</kbd> Baby Fry<br><code>2 commits</code> | Doubletail Twin-Lobe<br><sub>Royal Crest</sub> | Active (<48h) |
+| [**git-commits-betta-aquarium**](https://github.com/connormmckelvey/git-commits-betta-aquarium) | **Slate Grey body, Ocean Blue fins**<br><sub>C 87% · Python 12%</sub> | <kbd>Level 2</kbd> Juvenile<br><code>25 commits</code> | Crowntail Spikes<br><sub>Compact Chubby</sub> | Idle (7d ago) |
+| [**portfolio**](https://github.com/connormmckelvey/portfolio) | **Canary Gold body, Flame Red fins**<br><sub>JavaScript 40% · HTML 34%</sub> | <kbd>Level 3</kbd> Mature Adult<br><code>132 commits</code> | Veiltail Cascade<br><sub>Compact Chubby</sub> | Idle (29d ago) |
+| [**Haplink**](https://github.com/connormmckelvey/Haplink) | **Ocean Blue body, Magenta Pink fins**<br><sub>Python 79% · C++ 18% · 5 Star Sparkles</sub> | <kbd>Level 2</kbd> Juvenile<br><code>40 commits</code> | Plakat Fighter Blade<br><sub>Agile Predator</sub> | Idle (61d ago) · 5 stars |
+| [**surgical-cleaning-robot**](https://github.com/connormmckelvey/surgical-cleaning-robot) | **Ocean Blue body, Slate Grey fins**<br><sub>Python 39% · C 36% · Small Fry</sub> | <kbd>Level 1</kbd> Baby Fry<br><code>5 commits</code> | Doubletail Twin-Lobe<br><sub>Sleek Torpedo</sub> | Idle (130d ago) |
+| [**surgical-arm-ros2**](https://github.com/connormmckelvey/surgical-arm-ros2) | **Ocean Blue body, Lime Green fins**<br><sub>Python 96% · Shell 3%</sub> | <kbd>Level 2</kbd> Juvenile<br><code>21 commits</code> | Doubletail Twin-Lobe<br><sub>Royal Crest</sub> | Idle (145d ago) |
 <!-- FISH_TABLE_END -->
 
 ---

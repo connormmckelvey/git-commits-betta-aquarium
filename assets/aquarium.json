@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:41:29.256282+00:00",
+  "updated_at": "2026-12-06T04:55:02.642694+00:00",
   "tank": {
     "width": 640,
     "height": 360,
@@ -13,12 +13,44 @@
   },
   "fish": [
     {
+      "name": "projects-hiro-sesame",
+      "full_name": "connormmckelvey/projects-hiro-sesame",
+      "repo_url": "https://github.com/connormmckelvey/projects-hiro-sesame",
+      "level": 1,
+      "stage": "Baby Fry",
+      "commits": 2,
+      "stars": 0,
+      "is_recent": true,
+      "last_active": "5h ago",
+      "appearance": "Magenta Pink body, Slate Grey fins (C++ 57% \u00b7 C 43% \u00b7 Small Fry, Active Bubble Puff)",
+      "colors": {
+        "primary": {
+          "role": "body_scales",
+          "language": "C++",
+          "percentage": 57,
+          "color_name": "Magenta Pink",
+          "hex": "#F34B7D"
+        },
+        "secondary": {
+          "role": "fins_and_veil",
+          "language": "C",
+          "percentage": 43,
+          "color_name": "Slate Grey",
+          "hex": "#555555"
+        }
+      },
+      "phenotype": {
+        "fin_style": "Doubletail Twin-Lobe",
+        "archetype": "Royal Crest"
+      }
+    },
+    {
       "name": "git-commits-betta-aquarium",
       "full_name": "connormmckelvey/git-commits-betta-aquarium",
       "repo_url": "https://github.com/connormmckelvey/git-commits-betta-aquarium",
       "level": 2,
       "stage": "Juvenile",
-      "commits": 24,
+      "commits": 25,
       "stars": 0,
       "is_recent": false,
       "last_active": "7d ago",
@@ -60,7 +92,7 @@
       "commits": 132,
       "stars": 0,
       "is_recent": false,
-      "last_active": "22d ago",
+      "last_active": "29d ago",
       "appearance": "Canary Gold body, Flame Red fins (JavaScript 40% \u00b7 HTML 34%)",
       "colors": {
         "primary": {
@@ -99,7 +131,7 @@
       "commits": 40,
       "stars": 5,
       "is_recent": false,
-      "last_active": "54d ago",
+      "last_active": "61d ago",
       "appearance": "Ocean Blue body, Magenta Pink fins (Python 79% \u00b7 C++ 18% \u00b7 5 Star Sparkles)",
       "colors": {
         "primary": {
@@ -138,7 +170,7 @@
       "commits": 5,
       "stars": 0,
       "is_recent": false,
-      "last_active": "123d ago",
+      "last_active": "130d ago",
       "appearance": "Ocean Blue body, Slate Grey fins (Python 39% \u00b7 C 36% \u00b7 Small Fry)",
       "colors": {
         "primary": {
@@ -177,7 +209,7 @@
       "commits": 21,
       "stars": 0,
       "is_recent": false,
-      "last_active": "138d ago",
+      "last_active": "145d ago",
       "appearance": "Ocean Blue body, Lime Green fins (Python 96% \u00b7 Shell 3%)",
       "colors": {
         "primary": {
@@ -205,45 +237,6 @@
       "phenotype": {
         "fin_style": "Doubletail Twin-Lobe",
         "archetype": "Royal Crest"
-      }
-    },
-    {
-      "name": "TACTUS-Medical-Robotics-FRI-Project",
-      "full_name": "connormmckelvey/TACTUS-Medical-Robotics-FRI-Project",
-      "repo_url": "https://github.com/connormmckelvey/TACTUS-Medical-Robotics-FRI-Project",
-      "level": 2,
-      "stage": "Juvenile",
-      "commits": 29,
-      "stars": 0,
-      "is_recent": false,
-      "last_active": "211d ago",
-      "appearance": "Flame Red body, Ocean Blue fins (HTML 51% \u00b7 Python 32%)",
-      "colors": {
-        "primary": {
-          "role": "body_scales",
-          "language": "HTML",
-          "percentage": 51,
-          "color_name": "Flame Red",
-          "hex": "#E34C26"
-        },
-        "secondary": {
-          "role": "fins_and_veil",
-          "language": "Python",
-          "percentage": 32,
-          "color_name": "Ocean Blue",
-          "hex": "#3572A5"
-        },
-        "accent": {
-          "role": "streamers_and_iridescence",
-          "language": "C++",
-          "percentage": 17,
-          "color_name": "Magenta Pink",
-          "hex": "#F34B7D"
-        }
-      },
-      "phenotype": {
-        "fin_style": "Rosetail Petal-Fringe",
-        "archetype": "Sleek Torpedo"
       }
     }
   ]
