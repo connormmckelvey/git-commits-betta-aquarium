@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:52:47.175338+00:00",
+  "updated_at": "2026-12-20T02:53:40.112251+00:00",
   "tank": {
     "width": 640,
     "height": 360,
@@ -18,11 +18,11 @@
       "repo_url": "https://github.com/connormmckelvey/portfolio",
       "level": 3,
       "stage": "Mature Adult",
-      "commits": 136,
+      "commits": 156,
       "stars": 0,
-      "is_recent": true,
-      "last_active": "13h ago",
-      "appearance": "Canary Gold body, Flame Red fins (JavaScript 46% \u00b7 HTML 28% \u00b7 Active Bubble Puff)",
+      "is_recent": false,
+      "last_active": "4d ago",
+      "appearance": "Canary Gold body, Flame Red fins (JavaScript 46% \u00b7 HTML 28%)",
       "colors": {
         "primary": {
           "role": "body_scales",
@@ -41,7 +41,7 @@
         "accent": {
           "role": "streamers_and_iridescence",
           "language": "CSS",
-          "percentage": 27,
+          "percentage": 26,
           "color_name": "Royal Violet",
           "hex": "#563D7C"
         }
@@ -57,7 +57,7 @@
       "repo_url": "https://github.com/connormmckelvey/git-commits-betta-aquarium",
       "level": 2,
       "stage": "Juvenile",
-      "commits": 26,
+      "commits": 27,
       "stars": 0,
       "is_recent": false,
       "last_active": "7d ago",
@@ -99,7 +99,7 @@
       "commits": 2,
       "stars": 0,
       "is_recent": false,
-      "last_active": "7d ago",
+      "last_active": "14d ago",
       "appearance": "Magenta Pink body, Slate Grey fins (C++ 57% \u00b7 C 43% \u00b7 Small Fry)",
       "colors": {
         "primary": {
@@ -131,7 +131,7 @@
       "commits": 40,
       "stars": 5,
       "is_recent": false,
-      "last_active": "68d ago",
+      "last_active": "75d ago",
       "appearance": "Ocean Blue body, Magenta Pink fins (Python 79% \u00b7 C++ 18% \u00b7 5 Star Sparkles)",
       "colors": {
         "primary": {
@@ -170,7 +170,7 @@
       "commits": 5,
       "stars": 0,
       "is_recent": false,
-      "last_active": "138d ago",
+      "last_active": "144d ago",
       "appearance": "Ocean Blue body, Slate Grey fins (Python 39% \u00b7 C 36% \u00b7 Small Fry)",
       "colors": {
         "primary": {
@@ -209,7 +209,7 @@
       "commits": 21,
       "stars": 0,
       "is_recent": false,
-      "last_active": "153d ago",
+      "last_active": "159d ago",
       "appearance": "Ocean Blue body, Lime Green fins (Python 96% \u00b7 Shell 3%)",
       "colors": {
         "primary": {
